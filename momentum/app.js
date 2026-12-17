@@ -1,10 +1,11 @@
-// Do not use 'var'.
-const a = 1;
-const b = 2;
-let myName = "Mack";
+const daysOfWeek = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
 
-console.log(a+b);
-console.log("Hello"+" I am" + myName);
+// Get Item from Array
+console.log(daysOfWeek[4]);
 
-myName = "MackGoo"
-console.log(myName);
+// Add one more day to the array
+daysOfWeek.push("8th day");
+
+console.log(daysOfWeek);
+console.log(daysOfWeek.pop());
+console.log(daysOfWeek);
