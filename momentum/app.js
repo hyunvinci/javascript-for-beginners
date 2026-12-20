@@ -1,10 +1,10 @@
 const player = {
     name: "mackgoo",
-    points: 10,
-    fat: true,
+    sayHello: function (otherPersonsName) {
+        console.log("hello! "+otherPersonsName+" nice to meet you!");
+    },
 };
 
-console.log(player);
-player.lastName = "wolf";
-player.points = player.points+15;
-console.log(player);
+console.log(player.name);
+player.sayHello("Aro");
+player.sayHello("Mackgoo");
