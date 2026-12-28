@@ -1,29 +1,28 @@
 const calculator = {
-    result: undefined,
-    add: function (a, b) {
-        this.result = a+b
-        console.log(a+'+'+b+'='+this.result);
+    plus: function (a, b) {
+        return a+b;
     },
     minus: function (a, b) {
-        this.result = a-b
-        console.log(a+'-'+b+'='+this.result);
+        return a-b;
     },
     multiply: function (a, b) {
-        this.result = a*b
-        console.log(a+'x'+b+'='+this.result);
+        return a*b;
     },
     division: function (a, b) {
-        this.result = a/b
-        console.log(a+'÷'+b+'='+this.result);
+        return a/b;
     },
     power: function (a, b) {
-        this.result = a**b
-        console.log(a+'**'+b+'='+this.result);
+        return a**b;
     }
 }
 
-calculator.add(3,4);
-calculator.minus(3,4);
-calculator.multiply(3,4);
-calculator.division(3,4);
-calculator.power(3,4);
+let result = 0;
+
+for (let i = 0; i < Object.keys(calculator).length; i++) {
+    result = calculator[Object.keys(calculator)[i]](
+        i + 10,
+        i === 0 ? i + 4 : result
+    );
+
+    console.log(result);
+}
