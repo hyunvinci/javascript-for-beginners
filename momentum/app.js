@@ -1,12 +1,16 @@
-function ageInput() {
-    const age = parseInt(prompt("How old are you ?"));
+const age = parseInt(prompt("How old are you ?"));
 
-    if(Number.isNaN(age)){
-        alert("Only numbers are allowed.");
-        return ageInput();
-    } else {
-        return age;
-    }
+if(isNaN(age) || age < 0){
+    console.log("Please write a real positive number.");
+} else if (age < 18){
+    console.log("You are too young");
+} else if (age >= 18 && age <= 50) {
+    console.log("You can drink.");
+} else if (age > 50 && age <= 80) {
+    console.log("Hit the gym! Old man.");
+} else if (age > 80) {
+    console.log("You can do whatever you want.");
+    continue;
+} else if (age === 100) {
+    console.log("You are a wise man.");
 }
-
-console.log(ageInput());
