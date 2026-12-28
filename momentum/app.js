@@ -16,9 +16,7 @@ const calculator = {
     }
 }
 
-let result = 0;
-
-for (let i = 0; i < Object.keys(calculator).length; i++) {
+for (let i = 0, result = 0; i < Object.keys(calculator).length; i++) {
     result = calculator[Object.keys(calculator)[i]](
         i + 10,
         i === 0 ? i + 4 : result
