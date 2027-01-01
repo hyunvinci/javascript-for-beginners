@@ -7,6 +7,8 @@
     <link rel="stylesheet" type="text/css" href="css/style.css" />
     <script src="js/greetings.js" type="text/javascript" defer></script>
     <script src="js/clock.js" type="text/javascript" defer></script>
+    <script src="js/quotes.js" type="text/javascript" defer></script>
+    <script src="js/background.js" type="text/javascript" defer></script>
     <title>Momentum App</title>
   </head>
   <body>
@@ -20,7 +22,11 @@
       <button type="submit" value="Log In">Log In</button>
     </form>
     <h1 id="greeting" class="hidden"></h1>
-    <h2 id="clock"></h2>
+    <h2 id="clock">00:00:00</h2>
+    <div id="quote">
+      <span></span>
+      <span></span>
+    </div>
     <hr />
     <button id="initialize" class="hidden">Initialize your name</button>
   </body>
